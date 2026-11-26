@@ -1,0 +1,6 @@
+# make.fun entry: Tell a Whole Story in 32 Characters
+node_modules/
+out/
+output/
+*.log
+.DS_Store
